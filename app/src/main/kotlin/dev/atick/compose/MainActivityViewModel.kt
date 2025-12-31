@@ -19,11 +19,11 @@ package dev.atick.compose
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
-import dev.atick.core.extensions.asOneTimeEvent
-import dev.atick.core.extensions.stateInDelayed
-import dev.atick.core.preferences.data.UserPreferencesDataSource
-import dev.atick.core.preferences.model.UserDataPreferences
-import dev.atick.core.ui.utils.UiState
+import dev.atick.compose.core.extensions.asOneTimeEvent
+import dev.atick.compose.core.extensions.stateInDelayed
+import dev.atick.compose.core.preferences.data.UserPreferencesDataSource
+import dev.atick.compose.core.preferences.model.UserDataPreferences
+import dev.atick.compose.core.ui.utils.UiState
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map

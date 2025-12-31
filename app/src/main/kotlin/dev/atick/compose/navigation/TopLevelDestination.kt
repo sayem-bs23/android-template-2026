@@ -24,8 +24,8 @@ import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.Person
 import androidx.compose.ui.graphics.vector.ImageVector
 import dev.atick.compose.R
-import dev.atick.feature.home.navigation.Home
-import dev.atick.feature.profile.navigation.Profile
+import dev.atick.compose.feature.home.navigation.Home
+import dev.atick.compose.feature.profile.navigation.Profile
 import kotlin.reflect.KClass
 
 /**

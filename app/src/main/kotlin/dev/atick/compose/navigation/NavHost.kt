@@ -20,19 +20,19 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import dev.atick.compose.ui.JetpackAppState
-import dev.atick.core.ui.utils.SnackbarAction
-import dev.atick.feature.auth.navigation.AuthNavGraph
-import dev.atick.feature.auth.navigation.authNavGraph
-import dev.atick.feature.auth.navigation.navigateToSignInScreen
-import dev.atick.feature.auth.navigation.navigateToSignUpScreen
-import dev.atick.feature.auth.navigation.signInScreen
-import dev.atick.feature.auth.navigation.signUpScreen
-import dev.atick.feature.home.navigation.HomeNavGraph
-import dev.atick.feature.home.navigation.homeNavGraph
-import dev.atick.feature.home.navigation.homeScreen
-import dev.atick.feature.home.navigation.itemScreen
-import dev.atick.feature.home.navigation.navigateToItemScreen
-import dev.atick.feature.profile.navigation.profileScreen
+import dev.atick.compose.core.ui.utils.SnackbarAction
+import dev.atick.compose.feature.auth.navigation.AuthNavGraph
+import dev.atick.compose.feature.auth.navigation.authNavGraph
+import dev.atick.compose.feature.auth.navigation.navigateToSignInScreen
+import dev.atick.compose.feature.auth.navigation.navigateToSignUpScreen
+import dev.atick.compose.feature.auth.navigation.signInScreen
+import dev.atick.compose.feature.auth.navigation.signUpScreen
+import dev.atick.compose.feature.home.navigation.HomeNavGraph
+import dev.atick.compose.feature.home.navigation.homeNavGraph
+import dev.atick.compose.feature.home.navigation.homeScreen
+import dev.atick.compose.feature.home.navigation.itemScreen
+import dev.atick.compose.feature.home.navigation.navigateToItemScreen
+import dev.atick.compose.feature.profile.navigation.profileScreen
 
 /**
  * Composable function that sets up the navigation host for the Jetpack Compose application.

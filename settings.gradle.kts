@@ -61,30 +61,6 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 include(":app")
 
-// ... Core
-include(":core:android")
-include(":core:network")
-include(":core:preferences")
-include(":core:room")
-include(":core:ui")
-
-// ... Data
-include(":data")
-
-// ... Feature
-include(":feature:auth")
-include(":feature:home")
-include(":feature:profile")
-include(":feature:settings")
-
-// ... Firebase
-include(":firebase:analytics")
-include(":firebase:firestore")
-include(":firebase:auth")
-
-// ... Sync
-include(":sync")
-
 check(JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
     """
     Jetpack requires JDK 17+ but it is currently using JDK ${JavaVersion.current()}.

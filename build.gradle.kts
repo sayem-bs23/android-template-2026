@@ -33,30 +33,6 @@ plugins {
 dependencies {
     dokka(project(":app"))
 
-    // ... Core
-    dokka(project(":core:android"))
-    dokka(project(":core:network"))
-    dokka(project(":core:preferences"))
-    dokka(project(":core:room"))
-    dokka(project(":core:ui"))
-
-    // ... Data
-    dokka(project(":data"))
-
-    // ... Feature
-    dokka(project(":feature:auth"))
-    dokka(project(":feature:home"))
-    dokka(project(":feature:profile"))
-    dokka(project(":feature:settings"))
-
-    // ... Firebase
-    dokka(project(":firebase:analytics"))
-    dokka(project(":firebase:firestore"))
-    dokka(project(":firebase:auth"))
-
-    // ... Sync
-    dokka(project(":sync"))
-
     // ... Dokka Plugins
     dokkaPlugin(libs.dokka.android.plugin)
     dokkaPlugin(libs.dokka.mermaid.plugin)

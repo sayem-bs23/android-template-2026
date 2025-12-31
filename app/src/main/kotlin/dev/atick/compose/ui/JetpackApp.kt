@@ -60,16 +60,16 @@ import androidx.navigation.NavDestination.Companion.hierarchy
 import dev.atick.compose.R
 import dev.atick.compose.navigation.JetpackNavHost
 import dev.atick.compose.navigation.TopLevelDestination
-import dev.atick.core.ui.components.AppBackground
-import dev.atick.core.ui.components.AppGradientBackground
-import dev.atick.core.ui.components.JetpackExtendedFab
-import dev.atick.core.ui.components.JetpackNavigationSuiteScaffold
-import dev.atick.core.ui.components.JetpackNavigationSuiteScope
-import dev.atick.core.ui.components.JetpackTopAppBarWithAvatar
-import dev.atick.core.ui.theme.GradientColors
-import dev.atick.core.ui.theme.LocalGradientColors
-import dev.atick.core.ui.utils.SnackbarAction
-import dev.atick.feature.settings.ui.SettingsDialog
+import dev.atick.compose.core.ui.components.AppBackground
+import dev.atick.compose.core.ui.components.AppGradientBackground
+import dev.atick.compose.core.ui.components.JetpackExtendedFab
+import dev.atick.compose.core.ui.components.JetpackNavigationSuiteScaffold
+import dev.atick.compose.core.ui.components.JetpackNavigationSuiteScope
+import dev.atick.compose.core.ui.components.JetpackTopAppBarWithAvatar
+import dev.atick.compose.core.ui.theme.GradientColors
+import dev.atick.compose.core.ui.theme.LocalGradientColors
+import dev.atick.compose.core.ui.utils.SnackbarAction
+import dev.atick.compose.feature.settings.ui.SettingsDialog
 
 /**
  * Composable function that represents the Jetpack Compose application.
