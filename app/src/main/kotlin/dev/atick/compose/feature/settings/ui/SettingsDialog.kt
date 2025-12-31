@@ -76,7 +76,7 @@ import dev.atick.compose.data.model.settings.Settings
 import dev.atick.compose.data.utils.FEEDBACK_URL
 import dev.atick.compose.data.utils.PRIVACY_POLICY_URL
 import dev.atick.compose.data.utils.TERMS_OF_SERVICE_URL
-import dev.atick.compose.feature.settings.R
+import dev.atick.compose.R
 
 /**
  * Settings dialog.

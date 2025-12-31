@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.ContainedLoadingIndicator
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
@@ -79,6 +80,7 @@ import kotlinx.coroutines.launch
  * @see updateStateWith
  * @see updateWith
  */
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Suppress("ktlint:compose:modifier-missing-check")
 @Composable
 fun <T : Any> StatefulComposable(

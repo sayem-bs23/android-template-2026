@@ -41,7 +41,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
-import dev.atick.compose.core.ui.R
+import dev.atick.compose.R
 
 /**
  * A Jetpack Compose text field with customizable appearance and optional error message display.

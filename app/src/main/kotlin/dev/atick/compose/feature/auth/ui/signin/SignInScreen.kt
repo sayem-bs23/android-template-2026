@@ -66,7 +66,7 @@ import dev.atick.compose.core.ui.utils.SnackbarAction
 import dev.atick.compose.core.ui.utils.StatefulComposable
 import dev.atick.compose.data.utils.PRIVACY_POLICY_URL
 import dev.atick.compose.data.utils.TERMS_OF_SERVICE_URL
-import dev.atick.compose.feature.auth.R
+import dev.atick.compose.R
 
 /**
  * Sign in screen.

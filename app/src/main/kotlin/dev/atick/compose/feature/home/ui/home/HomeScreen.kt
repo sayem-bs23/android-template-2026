@@ -25,6 +25,7 @@ import androidx.compose.foundation.lazy.staggeredgrid.rememberLazyStaggeredGridS
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CloudSync
 import androidx.compose.material.icons.filled.RocketLaunch
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
@@ -79,6 +80,7 @@ internal fun HomeScreen(
  * @param onJetpackCLick The click listener for jetpacks.
  * @param onDeleteJetpack The delete listener for jetpacks.
  */
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 private fun HomeScreen(
     jetpacks: List<Jetpack>,

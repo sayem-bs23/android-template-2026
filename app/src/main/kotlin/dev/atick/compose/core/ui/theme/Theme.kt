@@ -20,6 +20,7 @@ import android.os.Build
 import androidx.annotation.ChecksSdkIntAtLeast
 import androidx.annotation.VisibleForTesting
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialExpressiveTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
@@ -103,6 +104,7 @@ val DarkDefaultColorScheme = darkColorScheme(
  * @param disableDynamicTheming If `true`, disables the use of dynamic theming, even when it is
  *        supported. This parameter has no effect if [androidTheme] is `true`.
  */
+@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun JetpackTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),

@@ -44,7 +44,7 @@ import dev.atick.compose.core.ui.utils.PreviewDevices
 import dev.atick.compose.core.ui.utils.PreviewThemes
 import dev.atick.compose.core.ui.utils.SnackbarAction
 import dev.atick.compose.core.ui.utils.StatefulComposable
-import dev.atick.compose.feature.home.R
+import dev.atick.compose.R
 
 /**
  * Item screen.

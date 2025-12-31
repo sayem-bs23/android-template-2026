@@ -48,7 +48,7 @@ import dev.atick.compose.core.ui.utils.PreviewThemes
 import dev.atick.compose.core.ui.utils.SnackbarAction
 import dev.atick.compose.core.ui.utils.StatefulComposable
 import dev.atick.compose.data.model.profile.Profile
-import dev.atick.compose.feature.profile.R
+import dev.atick.compose.R
 
 /**
  * Profile screen.

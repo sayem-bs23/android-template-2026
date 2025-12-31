@@ -37,7 +37,7 @@ import coil.compose.AsyncImage
 import coil.compose.AsyncImagePainter.State.Error
 import coil.compose.AsyncImagePainter.State.Loading
 import coil.compose.rememberAsyncImagePainter
-import dev.atick.compose.core.ui.R
+import dev.atick.compose.R
 import dev.atick.compose.core.ui.theme.LocalTintTheme
 
 /**

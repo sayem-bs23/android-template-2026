@@ -24,7 +24,7 @@ import android.content.Intent
 import androidx.work.ForegroundInfo
 import dev.atick.compose.core.extensions.createNotificationChannel
 import dev.atick.compose.core.extensions.createProgressNotification
-import dev.atick.compose.sync.R
+import dev.atick.compose.R
 
 private const val SYNC_NOTIFICATION_ID = 0
 private const val SYNC_NOTIFICATION_CHANNEL_ID = "SyncNotificationChannel"

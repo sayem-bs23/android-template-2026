@@ -227,7 +227,7 @@ private fun JetpackScaffold(
             if (appState.shouldShowFab) {
                 JetpackExtendedFab(
                     icon = Icons.Default.RocketLaunch,
-                    text = R.string.add,
+                    text = R.string.settings,
                     onClick = appState::navigateToItemScreen,
                 )
             }

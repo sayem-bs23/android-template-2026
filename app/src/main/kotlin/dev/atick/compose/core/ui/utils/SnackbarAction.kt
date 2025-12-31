@@ -17,7 +17,7 @@
 package dev.atick.compose.core.ui.utils
 
 import androidx.annotation.StringRes
-import dev.atick.compose.core.ui.R
+import dev.atick.compose.R
 
 /**
  * Represents different action types that can be attached to a Snackbar message.

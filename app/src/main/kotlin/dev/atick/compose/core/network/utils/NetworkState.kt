@@ -17,7 +17,7 @@
 package dev.atick.compose.core.network.utils
 
 import androidx.annotation.StringRes
-import dev.atick.compose.core.network.R
+import dev.atick.compose.R
 
 /**
  * Network state.
